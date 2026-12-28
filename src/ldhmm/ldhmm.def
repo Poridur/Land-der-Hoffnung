@@ -1,0 +1,11 @@
+LIBRARY ldhmm.dll
+EXPORTS
+  mciSendCommandA = ldh_mciSendCommandA@16
+  mciGetErrorStringA = ldh_mciGetErrorStringA@12
+  sndPlaySoundA = winmm.sndPlaySoundA
+  timeBeginPeriod = winmm.timeBeginPeriod
+  timeEndPeriod = winmm.timeEndPeriod
+  timeGetDevCaps = winmm.timeGetDevCaps
+  timeGetTime = winmm.timeGetTime
+  timeKillEvent = winmm.timeKillEvent
+  timeSetEvent = winmm.timeSetEvent

@@ -1,0 +1,32 @@
+name: Fehler melden / Report a bug
+description: Etwas funktioniert nicht oder sieht falsch aus. / Something doesn't work or looks wrong.
+labels: [fehler]
+body:
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux, Andere / other]
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: Paket und Version / Package and version
+      placeholder: z. B. LdH-Patch-1.0.0-macOS.zip, macOS 15.2
+    validations: {required: true}
+  - type: dropdown
+    id: quelle
+    attributes:
+      label: Spielquelle / Game source
+      options: [Original-CD, BIN/CUE-Abbild, ISO-Abbild, Kopierter CD-Ordner, Andere / other]
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert? / What happened?
+      description: Was wurde gemacht, was wurde erwartet, was kam stattdessen? Bildschirmfotos helfen.
+    validations: {required: true}
+  - type: textarea
+    id: logs
+    attributes:
+      label: Protokolle / Logs
+      description: Leere Datei `debug.on` in den Spielordner legen, Fehler nachstellen, `ldhmm_*.log` hier hineinziehen. Mac zusätzlich `~/Library/Application Support/Land der Hoffnung/launcher.log`.

@@ -1,0 +1,26 @@
+LAND DER HOFFNUNG für macOS (11 oder neuer, Intel und Apple Silicon)
+====================================================================
+
+1. "Land der Hoffnung.app" in den Programme-Ordner ziehen.
+2. Beim ersten Mal warnt macOS, weil die App nicht von Apple beglaubigt ist:
+   - macOS 15 und neuer: Die App öffnen, die Meldung mit "Fertig" schließen, dann
+     Systemeinstellungen → Datenschutz & Sicherheit → ganz unten "Dennoch öffnen".
+   - bis macOS 14: Rechtsklick auf die App → "Öffnen" → "Öffnen".
+   Ohne diesen Umweg geht es über das Terminal (lädt und installiert die App):
+     curl -fsSL https://raw.githubusercontent.com/Poridur/Land-der-Hoffnung/main/install/mac.sh | sh
+3. Auf Apple Silicon wird bei Bedarf Rosetta 2 installiert.
+
+Patch-Version: Beim ersten Start fragt die App nach der Original-CD oder einem
+CD-Abbild (.cue mit .bin – nur damit gibt es Musik – oder .iso).
+Für die Videos wird ffmpeg benötigt (Homebrew: brew install ffmpeg); ohne läuft
+das Spiel trotzdem.
+
+Anzeige: Beim ersten Start fragt die App, ob das Spiel im Fenster oder im Vollbild
+laufen soll und wie groß (automatisch, 100 %, 150 %, 200 %). Danach erscheint bei
+jedem Start kurz ein Startfenster mit "Anzeige …" zum Ändern (nach 5 Sekunden
+startet das Spiel von selbst). Im Spiel schaltet ⌥+Enter zwischen Fenster und
+Vollbild um (die Größe passt sich beim nächsten Start an).
+
+Spiel, Spielstände und Protokoll liegen in
+~/Library/Application Support/Land der Hoffnung
+(zum Neuinstallieren diesen Ordner löschen).

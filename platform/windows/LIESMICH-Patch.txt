@@ -1,0 +1,39 @@
+LAND DER HOFFNUNG - Kompatibilitaets-Patch fuer Windows 10/11
+=============================================================
+
+Benötigt wird die Original-CD von Land der Hoffnung (Innonics, 1999)
+oder ein Abbild davon (.cue/.bin oder .iso).
+
+1. Diesen Ordner an einen beschreibbaren Ort entpacken, z. B. Dokumente.
+   (Nicht nach C:\Programme - das Spiel speichert in seinem Ordner.)
+2. CD einlegen und Setup.exe starten. Wird keine CD gefunden, öffnet Setup ein
+   Fenster zur Auswahl des CD-Abbilds (.cue oder .iso). Alternativ die Datei auf
+   Setup.exe ziehen.
+   Meldet Windows "Der Computer wurde durch Windows geschützt": auf "Weitere
+   Informationen" und dann "Trotzdem ausführen" klicken (Setup ist nicht
+   kostenpflichtig signiert).
+3. Videos: Intro und Zwischensequenzen liegen im Format Indeo 5 vor, das
+   Windows nicht mehr abspielt. Setup fragt, was geschehen soll:
+     1 = umwandeln (empfohlen): in MS Video 1, das jedes Windows abspielt.
+         Dauert je nach PC etwa 1 bis 10 Minuten (alle Prozessorkerne werden
+         genutzt), das Bild ist etwas groeber als im Original.
+     2 = Indeo-Codec von der CD installieren (Administratorrechte noetig;
+         veraltet und von Microsoft abgeschaltet - nicht empfohlen)
+     3 = ueberspringen: Das Spiel laeuft, die Videos bleiben schwarz.
+   Setup kann spaeter erneut gestartet werden, Spielstaende bleiben erhalten.
+4. Setup legt die Verknüpfung "Land der Hoffnung" auf dem Desktop an und kann das
+   Spiel gleich starten. Sonst: LDH\START.exe im Spielordner.
+
+Musik: Mit einem .cue/.bin-Abbild wird die CD-Musik mit installiert. Bei
+Installation von CD/ISO spielt das Spiel die Musik von der eingelegten CD.
+
+Was der Patch macht:
+- Fenstermodus (cnc-ddraw), kein schwarzer Vollbildschirm
+- Vollbild auf Wunsch: LDH\Anzeige.exe starten (Fenster/Vollbild) oder im Spiel
+  Alt+Enter (wechselt auf 800 x 600, wird gemerkt)
+- CD-Musik aus WAV-Dateien, kein CD-Laufwerk noetig
+- Einstellungen (LOH.INI) im Spielordner statt in C:\Windows
+- geringere CPU-Last
+
+Probleme? Leere Datei debug.on im Ordner LDH anlegen, Spiel starten und die
+Dateien ldhmm_*.log beim Fehlerbericht anhaengen.

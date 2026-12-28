@@ -1,0 +1,13 @@
+LAND DER HOFFNUNG fuer Windows 10/11
+====================================
+
+1. Den Ordner "Land der Hoffnung" an einen beschreibbaren Ort kopieren,
+   z. B. Dokumente (nicht nach C:\Programme).
+2. Spiel starten: START.exe
+
+Laeuft im Fenster, ohne CD. Einstellungen und Spielstaende liegen im Spielordner.
+Fenster oder Vollbild: Anzeige.exe im Spielordner starten, oder im Spiel
+Alt+Enter (wechselt auf 800 x 600, wird gemerkt).
+
+Probleme? Leere Datei debug.on im Spielordner anlegen, Spiel starten und die
+Dateien ldhmm_*.log beim Fehlerbericht anhaengen.

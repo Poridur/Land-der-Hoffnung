@@ -1,0 +1,10 @@
+build/
+dist/
+*.o
+*.dll
+!third_party/wine-wow64fix/wow64cpu.dll
+third_party/cnc-ddraw/inc/git.h
+.DS_Store
+*.exe
+/tests/.tmp/
+__pycache__/

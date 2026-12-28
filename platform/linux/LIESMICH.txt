@@ -1,0 +1,22 @@
+LAND DER HOFFNUNG für Linux
+===========================
+
+Voraussetzung: Wine (ab 8.0, mit 32-Bit-Unterstützung), optional ffmpeg für die Videos.
+  Debian/Ubuntu: sudo dpkg --add-architecture i386 && sudo apt update && sudo apt install wine wine32 ffmpeg
+  Fedora:        sudo dnf install wine ffmpeg
+
+Starten:  ./ldh.sh
+
+Patch-Version: Beim ersten Start wird von der Original-CD installiert. Eingelegte CDs
+werden automatisch gefunden, sonst Pfad angeben:
+  ./ldh.sh /pfad/zu/LDH.cue     (mit Musik)
+  ./ldh.sh /pfad/zu/LDH.iso     (ohne Musik)
+
+Anzeige (Fenster/Vollbild und Größe): Mit zenity erscheint beim Start ein kurzes
+Startfenster mit "Anzeige …". Ohne zenity oder direkt:
+  ./ldh.sh --anzeige                    Auswahl (mit zenity)
+  ./ldh.sh --anzeige vollbild           Vollbild, bildschirmfüllend
+  ./ldh.sh --anzeige fenster 150        Fenster mit 150 %
+Im Spiel schaltet Alt+Enter zwischen Fenster und Vollbild um.
+
+Spiel und Spielstände liegen im Unterordner LDH, die Wine-Umgebung in prefix.

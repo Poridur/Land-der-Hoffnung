@@ -1,0 +1,31 @@
+name: Testbericht / Test report
+description: Wie läuft das Spiel? Auch Berichte „alles klappt“ helfen. / Tell us how it runs for you – even if everything works.
+labels: [testbericht]
+body:
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux, Andere / other]
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: Paket und Version / Package and version
+    validations: {required: true}
+  - type: checkboxes
+    id: geprueft
+    attributes:
+      label: Was lief? / What worked?
+      options:
+        - label: Installation
+        - label: Intro mit Ton / Intro with sound
+        - label: Musik im Menü und im Spiel / Music
+        - label: Mission gestartet / Started a mission
+        - label: Speichern und Laden / Save and load
+        - label: Fenster und Vollbild (Alt+Enter) / Window and fullscreen
+        - label: Länger als 30 Minuten gespielt / Played for more than 30 minutes
+  - type: textarea
+    id: notizen
+    attributes:
+      label: Anmerkungen / Notes
